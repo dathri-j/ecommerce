@@ -1,5 +1,8 @@
 import os
+import re
 from decimal import Decimal
+from pathlib import Path
+from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.contrib.auth.models import Group
 from django.core.files.base import ContentFile
@@ -52,7 +55,15 @@ CATALOG = [
 
 
 class Command(BaseCommand):
-    help = "Load demo catalogue (with generated product images), coupons and demo users"
+    help = "Load demo catalogue (real photos from seed_images/ if present, else generated art), coupons and demo users"
+
+    @staticmethod
+    def real_photos(p):
+        """seed_images/<product-slug>.jpg  (extra photos: <slug>-2.jpg, <slug>-3.jpg ...)"""
+        d = Path(settings.BASE_DIR) / "seed_images"
+        if not d.is_dir(): return []
+        pat = re.compile(rf"^{re.escape(p.slug)}(-\d+)?\.(jpe?g|png|webp)$", re.I)
+        return sorted(f for f in d.iterdir() if pat.match(f.name))
 
     def handle(self, *a, **k):
         call_command("setup_roles"); U = get_user_model()
@@ -78,7 +89,13 @@ class Command(BaseCommand):
                         sku = f"{name[:3].upper()}{p.id}-{s}-{col[:3].upper()}".replace(" ", "")
                         v = ProductVariant.objects.create(product=p, sku=sku, size=s, color=col, price=Decimal(price))
                         Inventory.objects.create(variant=v, opening_stock=30, available_stock=30)
-            if not p.images.exists():   # also upgrades products from the earlier 5-item seed
+            real = self.real_photos(p)
+            if real:   # real photos you put in seed_images/ win over generated art
+                p.images.all().delete()
+                for i, path in enumerate(real):
+                    img = ProductImage(product=p, is_primary=(i == 0))
+                    img.image.save(f"{p.slug}-{i + 1}{path.suffix.lower()}", ContentFile(path.read_bytes()), save=True)
+            elif not p.images.exists():   # fallback: generated illustration
                 for i, col in enumerate(colors[:2]):
                     img = ProductImage(product=p, is_primary=(i == 0))
                     img.image.save(f"{p.slug}-{col.lower()}.webp", ContentFile(make_image(art, col, cat, name)), save=True)
