@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import api from '../services/api'
 import { useAuth } from '../context/AuthContext'
-import { errMsg, inr } from '../utils/format'
+import { errMsg, imgUrl, inr } from '../utils/format'
 
 export default function ProductPage() {
   const { id } = useParams(); const nav = useNavigate(); const { me, notify } = useAuth()
@@ -17,7 +17,7 @@ export default function ProductPage() {
   if (!p) return <div className="card">Loading…</div>
   const r = rv.stats
   return (<>
-    <div className="card"><div className="ph" style={{ height: 160 }}>🛒</div><h2>{p.name}</h2><p>{p.description}</p>
+    <div className="card">{p.images?.length ? <div className="gallery">{p.images.map(i => <img key={i.id} className="pimg big" src={imgUrl({ images: [i] })} alt={p.name} />)}</div> : <div className="ph" style={{ height: 160 }}>🛒</div>}<h2>{p.name}</h2><p>{p.description}</p>
       <div className="row">
         <select value={vid} onChange={e => setVid(e.target.value)}>{p.variants.filter(v => v.is_active).map(v => <option key={v.id} value={v.id} disabled={!v.stock}>{[v.size, v.color].filter(Boolean).join(' / ') || 'Standard'} — {inr(v.final_price)} {v.stock ? (v.stock <= 5 ? `(only ${v.stock} left)` : '') : '(sold out)'}</option>)}</select>
         <input type="number" min="1" value={qty} onChange={e => setQty(e.target.value)} style={{ width: 70 }} />

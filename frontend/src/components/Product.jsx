@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom'
-import { inr } from '../utils/format'
+import { imgUrl, inr } from '../utils/format'
 export default function ProductCard({ p }) {
   return (
     <div className="card">
-      <div className="ph">🛒</div>
+      <Link to={`/product/${p.id}`}>{imgUrl(p) ? <img className="pimg" src={imgUrl(p)} alt={p.name} loading="lazy" /> : <div className="ph">🛒</div>}</Link>
       <Link to={`/product/${p.id}`}><b>{p.name}</b></Link>
       <div className="mut">{p.brand_name} · {p.category_name}</div>
       <div className="price">{p.min_price && <>from <b>{inr(p.min_price)}</b></>} {+p.discount_percent > 0 && <span className="tag">{+p.discount_percent}% off</span>}</div>
