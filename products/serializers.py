@@ -20,9 +20,18 @@ class VariantSerializer(serializers.ModelSerializer):
 
 
 class ImageSerializer(serializers.ModelSerializer):
-    image = serializers.ImageField(validators=[validate_image])
+    image = serializers.ImageField(required=False, allow_null=True, validators=[validate_image])
+    url = serializers.SerializerMethodField()
     class Meta:
-        model = ProductImage; fields = ["id", "image", "is_primary"]
+        model = ProductImage; fields = ["id", "image", "image_url", "url", "credit", "is_primary"]
+    def get_url(self, o):
+        if o.image_url: return o.image_url
+        if not o.image: return ""
+        req = self.context.get("request"); return req.build_absolute_uri(o.image.url) if req else o.image.url
+    def validate(self, d):
+        if not d.get("image") and not d.get("image_url"):
+            raise serializers.ValidationError("Provide an image file or an image_url.")
+        return d
 
 
 class ProductSerializer(serializers.ModelSerializer):

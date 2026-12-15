@@ -74,8 +74,13 @@ class ProductVariant(models.Model):
 
 class ProductImage(models.Model):
     product = models.ForeignKey(Product, on_delete=models.CASCADE, related_name="images")
-    image = models.ImageField(upload_to="products/")
+    image = models.ImageField(upload_to="products/", blank=True, null=True)   # uploaded file (optional)
+    image_url = models.URLField(max_length=500, blank=True)                    # remote photo (optional)
+    credit = models.CharField(max_length=120, blank=True)
     is_primary = models.BooleanField(default=False)
+    @property
+    def src(self):
+        return self.image_url or (self.image.url if self.image else "")
 
 
 class Inventory(models.Model):
