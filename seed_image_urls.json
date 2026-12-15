@@ -1,0 +1,363 @@
+{
+ "_note": "Real photographs from Unsplash (free under the Unsplash License). Each 'photo' id was read from the photo's own Unsplash page. Entries with a 'standin' note use the closest verified photo from the same category until an exact one is added.",
+ "classic-cotton-tee": [
+  {
+   "photo": "photo-1778671394516-8270eac13c42",
+   "credit": "Avtar Singh / Unsplash",
+   "alt": "A plain white t-shirt hangs on a wooden hanger",
+   "page": "https://unsplash.com/photos/a-plain-white-t-shirt-hangs-on-a-wooden-hanger-8ACmRoleM24"
+  },
+  {
+   "photo": "photo-1583743814966-8936f5b7be1a",
+   "credit": "Faith & Yarn / Unsplash",
+   "alt": "black crew neck t-shirt",
+   "page": "https://unsplash.com/photos/black-crew-neck-t-shirt-Wr0TpKqf26s"
+  }
+ ],
+ "graphic-print-tee": [
+  {
+   "photo": "photo-1778426140719-26f148a046ce",
+   "credit": "insung yoon / Unsplash",
+   "alt": "White t-shirt with blue text",
+   "page": "https://unsplash.com/photos/white-t-shirt-with-blue-text-good-luck-and-happiness-heiY3B5Ib6k"
+  },
+  {
+   "photo": "photo-1562157873-818bc0726f68",
+   "credit": "Md Salman / Unsplash",
+   "alt": "assorted color folded shirts on wooden panel",
+   "page": "https://unsplash.com/photos/assorted-color-folded-shirts-on-wooden-panel-tWOz2_EK5EQ"
+  }
+ ],
+ "cricket-tee": [
+  {
+   "photo": "photo-1581655353564-df123a1eb820",
+   "credit": "Haryo Setyadi / Unsplash",
+   "alt": "white crew neck t-shirt",
+   "page": "https://unsplash.com/photos/white-crew-neck-t-shirt-acn5ERAeSb4"
+  },
+  {
+   "photo": "photo-1564859228273-274232fdb516",
+   "credit": "Sincerely Media / Unsplash",
+   "alt": "men's white crew-neck shirt",
+   "page": "https://unsplash.com/photos/mens-white-crew-neck-shirt-9ShY-Tq70Mc"
+  }
+ ],
+ "fleece-hoodie": [
+  {
+   "photo": "photo-1556821840-3a63f95609a7",
+   "credit": "Jannes Jacobs / Unsplash",
+   "alt": "man wearing grey pullover hoodie",
+   "page": "https://unsplash.com/photos/man-wearing-grey-pullover-hoodie-a_KC8ocB650"
+  },
+  {
+   "photo": "photo-1579572331145-5e53b299c64e",
+   "credit": "Philipp Lansing / Unsplash",
+   "alt": "person in black hoodie jacket",
+   "page": "https://unsplash.com/photos/person-in-black-hoodie-jacket-REOoETloFqE"
+  }
+ ],
+ "zip-up-hoodie": [
+  {
+   "photo": "photo-1564557287817-3785e38ec1f5",
+   "credit": "The Ian / Unsplash",
+   "alt": "men wearing a grey hoodie jacket",
+   "page": "https://unsplash.com/photos/men-wearing-a-grey-hoodie-jacket-leaning-in-a-wall-during-daytime-ZCoqcrWp9GY"
+  }
+ ],
+ "slim-fit-jeans": [
+  {
+   "photo": "photo-1624378440847-4a64ee1a889d",
+   "credit": "Matthew Moloney / Unsplash",
+   "alt": "blue denim jeans on white textile",
+   "page": "https://unsplash.com/photos/blue-denim-jeans-on-white-textile-ytQeX4iQ7Uk"
+  }
+ ],
+ "runner-pro": [
+  {
+   "photo": "photo-1571008887538-b36bb32f4571",
+   "credit": "sporlab / Unsplash",
+   "alt": "pair of blue-and-white Adidas running shoes",
+   "page": "https://unsplash.com/photos/pair-of-blue-and-white-adidas-running-shoes-XiZ7pRvCzro"
+  }
+ ],
+ "street-sneakers": [
+  {
+   "photo": "photo-1560769629-975ec94e6a86",
+   "credit": "Irene Kredenets / Unsplash",
+   "alt": "pair of white-and-orange athletic shoes on white box",
+   "page": "https://unsplash.com/photos/pair-of-white-and-orange-athletic-shoes-on-white-box-dwKiHoqqxk8"
+  }
+ ],
+ "casual-canvas-shoes": [
+  {
+   "photo": "photo-1551747777-458b63c6ae38",
+   "credit": "Suganth / Unsplash",
+   "alt": "person wearing white low-top sneakers",
+   "page": "https://unsplash.com/photos/person-wearing-white-low-top-sneakers-QrgRNPSku4c"
+  }
+ ],
+ "over-ear-headphones": [
+  {
+   "photo": "photo-1596628319258-c6f3f387a1ed",
+   "credit": "Niclas Illg / Unsplash",
+   "alt": "black and white headphones on white table",
+   "page": "https://unsplash.com/photos/black-and-white-headphones-on-white-table-l9Z8SE377OU"
+  },
+  {
+   "photo": "photo-1590658268037-6bf12165a8df",
+   "credit": "Daniel Romero / Unsplash",
+   "alt": "black and white headphones on white table",
+   "page": "https://unsplash.com/photos/black-and-white-headphones-on-white-table-6V5vTuoeCZg"
+  }
+ ],
+ "wireless-earbuds": [
+  {
+   "photo": "photo-1606220588913-b3aacb4d2f46",
+   "credit": "TheRegisti / Unsplash",
+   "alt": "black and blue bluetooth earbuds",
+   "page": "https://unsplash.com/photos/black-and-blue-bluetooth-earbuds-qt9_OfTaaeY"
+  },
+  {
+   "photo": "photo-1722439667098-f32094e3b1d4",
+   "credit": "Arjun Anil / Unsplash",
+   "alt": "A pair of black earphones sitting on top of a table",
+   "page": "https://unsplash.com/photos/a-pair-of-black-earphones-sitting-on-top-of-a-table-ymfiokQznTo"
+  },
+  {
+   "photo": "photo-1606741965326-cb990ae01bb2",
+   "credit": "insung yoon / Unsplash",
+   "alt": "white earbuds with case",
+   "page": "https://unsplash.com/photos/white-apple-earpods-with-case-mru38VH7tII"
+  }
+ ],
+ "fitness-band": [
+  {
+   "photo": "photo-1580477371194-4593e3c7c6cf",
+   "credit": "Nidheesh Kavalan / Unsplash",
+   "alt": "white watch with white sports band",
+   "page": "https://unsplash.com/photos/white-apple-watch-with-white-sports-band-wscuT4NtHXE"
+  },
+  {
+   "photo": "photo-1590454973420-ec89dc9ad192",
+   "credit": "Morgan Richardson / Unsplash",
+   "alt": "silver aluminum case watch with pink sport band",
+   "page": "https://unsplash.com/photos/silver-aluminum-case-apple-watch-with-pink-sport-band-DblhZXLYFxU"
+  }
+ ],
+ "smart-watch": [
+  {
+   "photo": "photo-1517502474097-f9b30659dadb",
+   "credit": "Lloyd Dirks / Unsplash",
+   "alt": "silver Apple Watch with black Sport Band",
+   "page": "https://unsplash.com/photos/shallow-focus-photography-of-silver-apple-watch-with-black-sport-band-qdY76gIYbw8"
+  }
+ ],
+ "bluetooth-speaker": [
+  {
+   "photo": "photo-1586019930782-409306eb757d",
+   "credit": "Joseph Greve / Unsplash",
+   "alt": "pink and gray portable speaker",
+   "page": "https://unsplash.com/photos/pink-and-gray-portable-speaker-8YNC7uSa2bM"
+  },
+  {
+   "photo": "photo-1549400854-b4300f444934",
+   "credit": "Ryan Waring / Unsplash",
+   "alt": "black portable speaker",
+   "page": "https://unsplash.com/photos/black-portable-speaker-eeEsmrTVH7Q"
+  }
+ ],
+ "portable-mini-speaker": [
+  {
+   "photo": "photo-1549400854-b4300f444934",
+   "credit": "Ryan Waring / Unsplash",
+   "alt": "black portable speaker",
+   "page": "https://unsplash.com/photos/black-portable-speaker-eeEsmrTVH7Q"
+  },
+  {
+   "photo": "photo-1586019930782-409306eb757d",
+   "credit": "Joseph Greve / Unsplash",
+   "alt": "pink and gray portable speaker",
+   "page": "https://unsplash.com/photos/pink-and-gray-portable-speaker-8YNC7uSa2bM"
+  }
+ ],
+ "insulated-steel-bottle": [
+  {
+   "photo": "photo-1544003484-3cd181d17917",
+   "credit": "Karl K\u00f6hler / Unsplash",
+   "alt": "black stainless steel water bottle on white backdrop",
+   "page": "https://unsplash.com/photos/black-mizu-stainless-steel-tumbler-dGIEMeN2MV8"
+  }
+ ],
+ "yoga-water-bottle": [
+  {
+   "photo": "photo-1544003484-3cd181d17917",
+   "credit": "Karl K\u00f6hler / Unsplash",
+   "alt": "black stainless steel water bottle on white backdrop",
+   "page": "https://unsplash.com/photos/black-mizu-stainless-steel-tumbler-dGIEMeN2MV8"
+  }
+ ],
+ "ceramic-coffee-mug": [
+  {
+   "photo": "photo-1610219171722-87b3f4170557",
+   "credit": "Mathilde Langevin / Unsplash",
+   "alt": "white ceramic mugs on white table",
+   "page": "https://unsplash.com/photos/white-ceramic-mugs-on-white-table-Q5xjxSfs1Lk"
+  }
+ ],
+ "travel-mug": [
+  {
+   "photo": "photo-1544003484-3cd181d17917",
+   "credit": "Karl K\u00f6hler / Unsplash",
+   "alt": "black stainless steel tumbler",
+   "page": "https://unsplash.com/photos/black-mizu-stainless-steel-tumbler-dGIEMeN2MV8"
+  }
+ ],
+ "study-desk-lamp": [
+  {
+   "photo": "photo-1605194004886-56d82f482d53",
+   "credit": "George Bakos / Unsplash",
+   "alt": "white and red table lamp",
+   "page": "https://unsplash.com/photos/white-and-red-table-lamp-qdJfBhmmv3E"
+  }
+ ],
+ "bedside-lamp": [
+  {
+   "photo": "photo-1521783988139-89397d761dce",
+   "credit": "Chastity Cortijo / Unsplash",
+   "alt": "white and clear desk lamp on white wooden nightstand near bed",
+   "page": "https://unsplash.com/photos/white-and-clear-desk-lamp-on-white-wooden-nightstand-near-bed-M8iGdeTSOkg"
+  }
+ ],
+ "everyday-backpack": [
+  {
+   "photo": "photo-1681334921874-5bafe8acf433",
+   "credit": "Erik Mclean / Unsplash",
+   "alt": "a black backpack sitting on the ground",
+   "page": "https://unsplash.com/photos/a-black-backpack-sitting-on-the-ground-43xpOwurMEI"
+  }
+ ],
+ "gym-backpack": [
+  {
+   "photo": "photo-1599868082389-59b00bb8760d",
+   "credit": "Kawica Stewart / Unsplash",
+   "alt": "red and black backpack on white table",
+   "page": "https://unsplash.com/photos/red-and-black-backpack-on-white-table-3wcfuygszjU"
+  }
+ ],
+ "laptop-backpack": [
+  {
+   "photo": "photo-1547949003-9792a18a2601",
+   "credit": "Jakob Owens / Unsplash",
+   "alt": "black and brown leather backpack",
+   "page": "https://unsplash.com/photos/selective-focus-photography-of-black-and-brown-leather-backpack-on-rock-BmH09wAkJa8"
+  }
+ ],
+ "polarized-sunglasses": [
+  {
+   "photo": "photo-1526887520775-4b14b8aed897",
+   "credit": "Alexandru Acea / Unsplash",
+   "alt": "black framed sunglasses on white drawer",
+   "page": "https://unsplash.com/photos/black-framed-ray-ban-sunglasses-on-white-drawer-XHqTv6E5YDU"
+  },
+  {
+   "photo": "photo-1685715481110-19db0a76de2f",
+   "credit": "Mahbod Akhzami / Unsplash",
+   "alt": "sunglasses product photography",
+   "page": "https://unsplash.com/photos/a-pair-of-sunglasses-sitting-on-top-of-a-blue-circle-eHk4scAyUzU"
+  }
+ ],
+ "sport-sunglasses": [
+  {
+   "photo": "photo-1685715481110-19db0a76de2f",
+   "credit": "Mahbod Akhzami / Unsplash",
+   "alt": "sunglasses product photography",
+   "page": "https://unsplash.com/photos/a-pair-of-sunglasses-sitting-on-top-of-a-blue-circle-eHk4scAyUzU"
+  }
+ ],
+ "baseball-cap": [
+  {
+   "photo": "photo-1618914729549-2c9afb0558df",
+   "credit": "Ryan Stone / Unsplash",
+   "alt": "black orange and blue fitted cap",
+   "page": "https://unsplash.com/photos/black-orange-and-blue-fitted-cap-jmqumq7H72s"
+  }
+ ],
+ "running-cap": [
+  {
+   "photo": "photo-1618914729549-2c9afb0558df",
+   "credit": "Ryan Stone / Unsplash",
+   "alt": "black orange and blue fitted cap",
+   "page": "https://unsplash.com/photos/black-orange-and-blue-fitted-cap-jmqumq7H72s"
+  }
+ ],
+ "training-football": [
+  {
+   "photo": "photo-1519516806580-c11fe89bd47f",
+   "credit": "Ian Higbee / Unsplash",
+   "alt": "white and green soccer ball on green grass",
+   "page": "https://unsplash.com/photos/white-and-green-soccer-ball-on-green-grass-C64fclQF3Cc"
+  }
+ ],
+ "basketball": [
+  {
+   "photo": "photo-1518989229647-6377f907a0b2",
+   "credit": "Ben Hershey / Unsplash",
+   "alt": "Wilson NCAA basketball on black board",
+   "page": "https://unsplash.com/photos/wilson-ncaa-basketball-on-black-board-5nk3wSFUWZc"
+  }
+ ],
+ "relaxed-chinos": [
+  {
+   "photo": "photo-1624378440847-4a64ee1a889d",
+   "credit": "Matthew Moloney / Unsplash",
+   "alt": "blue denim jeans on white textile",
+   "page": "https://unsplash.com/photos/blue-denim-jeans-on-white-textile-ytQeX4iQ7Uk",
+   "standin": "Stand-in: trousers photo (jeans) until a chinos photo is added"
+  }
+ ],
+ "track-pants": [
+  {
+   "photo": "photo-1624378440847-4a64ee1a889d",
+   "credit": "Matthew Moloney / Unsplash",
+   "alt": "blue denim jeans on white textile",
+   "page": "https://unsplash.com/photos/blue-denim-jeans-on-white-textile-ytQeX4iQ7Uk",
+   "standin": "Stand-in: trousers photo (jeans) until a track-pants photo is added"
+  }
+ ],
+ "trail-hiker": [
+  {
+   "photo": "photo-1560769629-975ec94e6a86",
+   "credit": "Irene Kredenets / Unsplash",
+   "alt": "pair of white-and-orange athletic shoes on white box",
+   "page": "https://unsplash.com/photos/pair-of-white-and-orange-athletic-shoes-on-white-box-dwKiHoqqxk8",
+   "standin": "Stand-in: athletic shoe photo until a hiking-boot photo is added"
+  }
+ ],
+ "glass-water-bottle": [
+  {
+   "photo": "photo-1544003484-3cd181d17917",
+   "credit": "Karl K\u00f6hler / Unsplash",
+   "alt": "black stainless steel water bottle on white backdrop",
+   "page": "https://unsplash.com/photos/black-mizu-stainless-steel-tumbler-dGIEMeN2MV8",
+   "standin": "Stand-in: steel bottle photo until a glass-bottle photo is added"
+  }
+ ],
+ "aviator-sunglasses": [
+  {
+   "photo": "photo-1526887520775-4b14b8aed897",
+   "credit": "Alexandru Acea / Unsplash",
+   "alt": "black framed sunglasses on white drawer",
+   "page": "https://unsplash.com/photos/black-framed-ray-ban-sunglasses-on-white-drawer-XHqTv6E5YDU",
+   "standin": "Stand-in: sunglasses photo until an aviator photo is added"
+  }
+ ],
+ "bucket-hat": [
+  {
+   "photo": "photo-1618914729549-2c9afb0558df",
+   "credit": "Ryan Stone / Unsplash",
+   "alt": "black orange and blue fitted cap",
+   "page": "https://unsplash.com/photos/black-orange-and-blue-fitted-cap-jmqumq7H72s",
+   "standin": "Stand-in: cap photo until a bucket-hat photo is added"
+  }
+ ]
+}

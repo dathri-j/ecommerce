@@ -1,3 +1,4 @@
+import json
 import os
 import re
 from decimal import Decimal
@@ -58,6 +59,13 @@ class Command(BaseCommand):
     help = "Load demo catalogue (real photos from seed_images/ if present, else generated art), coupons and demo users"
 
     @staticmethod
+    def remote_photos(p):
+        """Verified Unsplash photos listed in seed_image_urls.json (served from Unsplash's CDN, nothing stored locally)."""
+        f = Path(settings.BASE_DIR) / "seed_image_urls.json"
+        if not f.exists(): return []
+        return [e for e in json.loads(f.read_text()).get(p.slug, []) if isinstance(e, dict) and e.get("photo")]
+
+    @staticmethod
     def real_photos(p):
         """seed_images/<product-slug>.jpg  (extra photos: <slug>-2.jpg, <slug>-3.jpg ...)"""
         d = Path(settings.BASE_DIR) / "seed_images"
@@ -95,6 +103,12 @@ class Command(BaseCommand):
                 for i, path in enumerate(real):
                     img = ProductImage(product=p, is_primary=(i == 0))
                     img.image.save(f"{p.slug}-{i + 1}{path.suffix.lower()}", ContentFile(path.read_bytes()), save=True)
+            elif self.remote_photos(p):   # remote real photos (no local storage)
+                p.images.filter(image_url="").delete()   # drop generated illustrations; keep earlier remote rows
+                p.images.filter(image_url__startswith="https://images.unsplash.com/").delete()
+                for i, e in enumerate(self.remote_photos(p)):
+                    ProductImage.objects.create(product=p, is_primary=(i == 0), credit=e.get("credit", ""),
+                        image_url=f"https://images.unsplash.com/{e['photo']}?auto=format&fit=crop&w=900&q=80")
             elif not p.images.exists():   # fallback: generated illustration
                 for i, col in enumerate(colors[:2]):
                     img = ProductImage(product=p, is_primary=(i == 0))
