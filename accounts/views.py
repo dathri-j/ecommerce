@@ -27,7 +27,9 @@ def _send_link(user, kind):
     token = default_token_generator.make_token(user)
     link = f"{settings.SITE_URL}/#/{kind}/{uid}/{token}"
     from .tasks import send_email_task
-    send_email_task.delay(f"{kind} link", f"Use this link: {link}", user.email)
+    subject = {"verify": "Verify your VELORA email", "reset": "Reset your VELORA password"}.get(kind, f"VELORA {kind} link")
+    body = f"Hello from VELORA – Everything You Love, All in One Place.\n\nUse this link: {link}\n\nIf you didn't request this, you can ignore this email."
+    send_email_task.delay(subject, body, user.email)
     return uid, token
 
 

@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { HashRouter, Link, Navigate, Route, Routes, useNavigate } from 'react-router-dom'
 import { AuthProvider, useAuth } from './context/AuthContext'
 import useNotifications from './hooks/useNotifications'
@@ -8,15 +8,18 @@ import { Forgot, Login, Register, Reset, Verify } from './pages/Auth'
 import { Cart, Checkout, Wishlist } from './pages/Shop'
 import { Account, Orders } from './pages/Orders'
 import Admin from './pages/Admin'
+import Logo from './components/Logo'
+import Footer from './components/Footer'
 
 const Private = ({ children }) => { const { me, ready } = useAuth(); return !ready ? null : me ? children : <Navigate to="/login" replace /> }
 
 function Shell() {
   const { me, ready, logout, toast, notify } = useAuth(); const nav = useNavigate(); const [q, setQ] = useState('')
   const notes = useNotifications(!!me, m => notify('🔔 ' + m)); const [open, setOpen] = useState(false)
+  useEffect(() => { document.title = 'VELORA – Everything You Love, All in One Place.' }, [])
   if (!ready) return null
   return (<>
-    <header><Link className="brand" to="/">🛍 ShopPy</Link>
+    <header><Logo />
       <input placeholder="Search products…" value={q} onChange={e => setQ(e.target.value)} onKeyDown={e => e.key === 'Enter' && nav('/?search=' + encodeURIComponent(q))} aria-label="Search" />
       <nav><Link to="/">Shop</Link>
         {me ? <><Link to="/wishlist">♡</Link><Link to="/cart">Cart</Link><Link to="/orders">Orders</Link>{me.is_staff && <Link to="/admin">Admin</Link>}
@@ -31,6 +34,7 @@ function Shell() {
       <Route path="/account" element={<Private><Account /></Private>} />
       <Route path="/admin" element={<Private><Admin /></Private>} /><Route path="/admin/:tab" element={<Private><Admin /></Private>} />
       <Route path="*" element={<div className="card">Page not found.</div>} /></Routes></main>
+    <Footer />
     {toast && <div id="toast" style={{ display: 'block' }}>{toast}</div>}
   </>)
 }

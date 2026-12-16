@@ -14,7 +14,9 @@ export default function Catalog() {
   const apply = () => setSp(Object.fromEntries(Object.entries(f).filter(([k, v]) => v && k !== 'page')))
   const page = +(sp.get('page') || 1)
   const go = n => setSp({ ...Object.fromEntries(sp), page: n })
+  const home = sp.toString() === ''
   return (<>
+    {home && <section className="hero"><span className="eyebrow">Welcome to VELORA</span><h1>Everything You Love,<br />All in One Place.</h1><p>Clothing, footwear, electronics, home and sport, curated in one store.</p></section>}
     <div className="row">
       <select value={f.category || ''} onChange={e => set('category', e.target.value)}><option value="">All categories</option>{cats.map(c => <option key={c.id} value={c.slug}>{c.name}</option>)}</select>
       <input type="number" placeholder="Min ₹" style={{ width: 90 }} value={f.min_price || ''} onChange={e => set('min_price', e.target.value)} />

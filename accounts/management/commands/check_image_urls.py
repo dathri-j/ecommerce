@@ -7,7 +7,7 @@ from products.models import ProductImage
 def probe(url, timeout=12):
     """Return (ok, detail). Uses HEAD, falls back to a ranged GET; requires a 200 and an image/* content type."""
     for method in ("HEAD", "GET"):
-        req = urllib.request.Request(url, method=method, headers={"User-Agent": "ShopPy-image-check/1.0", "Range": "bytes=0-1023"} if method == "GET" else {"User-Agent": "ShopPy-image-check/1.0"})
+        req = urllib.request.Request(url, method=method, headers={"User-Agent": "VELORA-image-check/1.0", "Range": "bytes=0-1023"} if method == "GET" else {"User-Agent": "VELORA-image-check/1.0"})
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 ctype = r.headers.get("Content-Type", "")

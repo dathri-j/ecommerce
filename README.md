@@ -1,4 +1,6 @@
-# ShopPy – Python Full-Stack E-Commerce Platform
+# VELORA – Everything You Love, All in One Place.
+
+VELORA is a Python full-stack e-commerce platform.
 
 Django 6 · Django REST Framework · JWT (SimpleJWT) · PostgreSQL · **React 18 (Vite, Axios, React Router)** · Redis cache · Celery tasks · optional S3 uploads.
 
